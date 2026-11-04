@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-252059714a.u65ge.cn/sitemap.xml
